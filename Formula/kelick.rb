@@ -10,8 +10,8 @@ class Kelick < Formula
 
   desc "Obi Emeka (Kelick) bio, works, links and KELICK services in your terminal"
   homepage "https://kelickhub.com.ng"
-  url "https://files.pythonhosted.org/packages/cd/73/379f245856a0914aa91aeb40590906fdd2a2cc3926649fddfe6060a4276e/kelick-1.3.1.tar.gz"
-  sha256 "26bc934bdc656865722a4c2faf3963120784baf54f2bead9b605ce0b9e40782f"
+  url "https://files.pythonhosted.org/packages/12/d4/439f3be16ffc7e8bfb4df68a7d22abc08af39fec4263e13f6451f91bf38c/kelick-1.4.0.tar.gz"
+  sha256 "a8301911903c2fabbb2de3af756c62a461431dd4b1260ecde6230b4702e1473e"
   license "MIT"
 
   depends_on "python@3.12"
